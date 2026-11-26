@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endoviewer"
+version = "0.1.0"
+description = "A local USB endoscope viewer with verified 1280 x 720 HD support."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["supercamera[opencv]==0.1.0"]
+
+[project.scripts]
+endoviewer = "camera:main"
+
+[tool.setuptools]
+py-modules = ["camera"]
